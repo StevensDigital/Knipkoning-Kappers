@@ -16,25 +16,26 @@ Website voor **Knipkoning Kappers**, een verzonnen herenkapper/barbershop in de 
 - **Online zetten:** later via Netlify (geen eigen domeinnaam in deze versie).
 - De map staat in OneDrive. Geeft Git vreemde fouten over vergrendelde bestanden, laat de gebruiker dan de OneDrive-synchronisatie pauzeren.
 
-## Pagina's (gepland, zie briefing §9)
+## Pagina's (gepland, zie briefing §10)
 
 | Pagina | Bestand |
 | --- | --- |
 | Home | `index.html` |
-| Diensten en prijzen | `diensten.html` |
+| Diensten en prijzen (met producten en stijlgalerij "Kies je fade") | `diensten.html` |
 | Afspraak maken | `afspraak.html` |
-| Over Karim | `over-karim.html` |
+| Over Karim (met team van 3 kappers) | `over-karim.html` |
 | Contact | `contact.html` |
+| Privacyverklaring (alleen gelinkt vanuit de footer) | `privacyverklaring.html` |
 
-Talen: eerst een volledige Nederlandse versie. Engels, Turks en Arabisch (van rechts naar links, `dir="rtl"`) komen later; hoe (aparte pagina's per taal of taalwissel met JavaScript) is nog niet besloten. Vraag dit voordat je eraan begint.
+**Talen (besloten 10-12-2026):** aparte pagina's per taal. Nederlands staat in de hoofdmap; Engels, Turks en Arabisch krijgen elk een eigen map (`en/`, `tr/`, `ar/`) met dezelfde 6 bestandsnamen. Alle versies krijgen `hreflang`-labels in de `<head>`, en de taalkeuze linkt naar dezelfde pagina in de andere taal. Arabisch krijgt `lang="ar" dir="rtl"` en de opmaak spiegelt mee (gebruik in CSS `margin-inline`/`padding-inline` i.p.v. links/rechts). Pagina's in een taalmap gebruiken `../css/…`, `../js/…` en `../images/…`. Volgorde: eerst de volledige Nederlandse versie, daarna pas de andere talen.
 
 ## Vaste keuzes voor deze site
 
 - **Hoofdknop** (afspraak "één duidelijke knop"): op elke pagina is **"Maak een afspraak"** de enige opvallende (gouden) knop. Binnenlopen, bellen, WhatsApp, Instagram en TikTok zijn duidelijk minder opvallend.
 - **Stijl:** zwart en antraciet, goud als accent, wit voor tekst; strakke, krachtige koppen; een kroon als subtiel logo-element. Kleuren, fonts en afstanden als CSS-variabelen in `:root` in **één stylesheet** `css/style.css`. Let op contrast: zwarte tekst op goud, geen witte.
 - **Geen externe bestanden of insluitingen** (geen Google Fonts, geen ingesloten Google Maps- of Instagram-feed): dat houdt de site snel en zonder cookiebanner. Kaart = eigen afbeelding met een link naar Google Maps.
-- **Header en footer worden in elke pagina gekopieerd** (geen includes). Pas bij een wijziging alle pagina's aan.
-- **Demo-boeking en drukte-blok:** voorbeeldgegevens staan los in een eigen JavaScript-bestand, zodat ze later makkelijk vervangen kunnen worden door een echt boekingssysteem (bijv. Salonized of Treatwell).
+- **Header en footer worden in elke pagina gekopieerd** (geen includes). Pas bij een wijziging alle pagina's aan: 6 per taal, dus straks 24 bestanden.
+- **Demo-boeking en drukte-blok:** voorbeeldgegevens staan los in een eigen JavaScript-bestand, zodat ze later makkelijk vervangen kunnen worden door een echt boekingssysteem (bijv. Salonized of Treatwell). Bij het boeken kiest de klant een dienst, een kapper (een van de 3, of "maakt niet uit"), een dag en een vrije tijd; de tijdsduur per dienst staat in briefing §5.
 - **Placeholders:** adres, telefoonnummer, foto's en social-accounts (`@knipkoning.denhaag`) zijn nep. Laat duidelijk zien dat het een demo is en presenteer voorbeeldreviews niet als echte reviews (ook niet in schema.org).
 - **Vindbaarheid:** elke pagina krijgt een eigen `<title>` en meta description met "Schilderswijk" en "Den Haag"; schema.org `HairSalon` met naam, openingstijden en prijzen; een korte FAQ (zie briefing §12).
 - **Foto's:** placeholders tot er echte zijn. Altijd met een beschrijvende Nederlandse `alt`, verkleind en kleiner dan 300 KB.

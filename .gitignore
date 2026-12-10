@@ -1,0 +1,6 @@
+# Windows-hulpbestanden
+Thumbs.db
+desktop.ini
+
+# Persoonlijke Claude-instellingen
+.claude/settings.local.json

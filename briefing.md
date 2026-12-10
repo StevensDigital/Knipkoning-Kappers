@@ -5,12 +5,12 @@
 >
 > Bijgewerkt op 10-12-2026 na een kritische review. Alles met **(voorstel)** is een aanname die nog bevestigd of aangepast kan worden.
 
-## Nog te beslissen
+## Besluiten (10-12-2026)
 
-1. **Kappers:** hoeveel kappers/stoelen zijn er, en mag de klant bij het boeken een eigen kapper kiezen?
-2. **Tijdsduur per dienst:** kloppen de voorgestelde tijden in §5?
-3. **Andere talen:** aparte pagina's per taal (`/en/`, `/tr/`, `/ar/`; beter vindbaar in Google, maar 20 bestanden in plaats van 5) of een taalwissel met JavaScript (minder werk, maar Google ziet alleen Nederlands)?
-4. **Producten:** verkoopt Karim producten (wax, baardolie, shampoo)? Zo ja: welke, en tonen we ze op de site?
+1. **Kappers:** 3 kappers (Karim + 2). De klant mag bij het boeken een eigen kapper kiezen, of "maakt niet uit". Zie §1.
+2. **Tijdsduur per dienst:** de tijden in §5 zijn definitief.
+3. **Andere talen:** aparte pagina's per taal in de mappen `/en/`, `/tr/` en `/ar/`, met `hreflang`-labels. Zie §9.
+4. **Producten:** Karim verkoopt producten in de zaak; ze worden op de site getoond, niet online verkocht. Zie §5.
 
 ## 1. Het bedrijf
 - **Naam:** Knipkoning Kappers
@@ -20,7 +20,7 @@
 - **KvK-nummer:** placeholder in de footer (een KvK-nummer is verplicht op een zakelijke website)
 - **Over Karim (tekst voor de site):**
   "Karim groeide op in de Schilderswijk en pakte op zijn zestiende voor het eerst de tondeuse. Vijftien jaar later kent hij de wijk als geen ander. Bij Knipkoning draait alles om vakwerk, respect en een strakke fade. Of je nu voor een snelle opfrisbeurt komt of voor een complete metamorfose: je loopt hier als een koning de deur uit."
-- **Team:** zie "Nog te beslissen" 1. Als er meer kappers zijn, komt er een team-blok op "Over Karim" (naam, foto-plek, specialiteit).
+- **Team:** 3 kappers: Karim en 2 collega's (namen en foto's: placeholders). Op "Over Karim" komt een team-blok met per kapper naam, foto-plek en specialiteit. Bij het boeken kies je een kapper of "maakt niet uit".
 - **Demo-site:** toon een klein, duidelijk label "Demo-website" zodat niemand denkt dat het een echte zaak is. Controleer vóór het online zetten of er in Den Haag niet al een echte zaak met deze naam bestaat.
 
 ## 2. Doelgroep
@@ -45,7 +45,7 @@
 - **Binnen 5 seconden** ziet een bezoeker op een telefoon (375 px breed), zonder te scrollen: logo, kop, de knop "Maak een afspraak" en een korte drukte-regel ("Nu: rustig · ±5 min wachten").
 
 ## 5. Diensten en prijzen
-| Dienst | Prijs | Duur (voorstel) |
+| Dienst | Prijs | Duur |
 | --- | --- | --- |
 | Knippen heren | €20 | 30 min |
 | Skin fade / fade | €25 | 45 min |
@@ -62,7 +62,12 @@
 | Vader + zoon | €32,50 | Knippen heren + jongens tot 12 jaar (los €35) |
 | Cadeaubon | vanaf €20 | Voor Vaderdag, Suikerfeest en verjaardagen; in deze versie alleen tonen, nog niet online verkopen |
 
-- **Producten:** zie "Nog te beslissen" 4.
+**Producten (te koop in de zaak; alleen tonen, niet online verkopen):**
+| Product | Prijs (voorbeeld) |
+| --- | --- |
+| Matte wax | €15 |
+| Baardolie | €17,50 |
+| Shampoo voor haar en baard | €12,50 |
 
 ## 6. Openingstijden
 - Maandag t/m zaterdag: 9:00 – 20:00
@@ -92,14 +97,14 @@
 - Taalkeuze bovenaan de pagina, goed zichtbaar op mobiel
 - Arabisch wordt van rechts naar links gelezen: de opmaak moet daarin meespiegelen (`dir="rtl"`)
 - Begin met een volledige Nederlandse versie; voeg de andere talen toe als die goed is
-- Hoe de talen gebouwd worden: zie "Nog te beslissen" 3. Kies je aparte pagina's, dan krijgen ze `hreflang`-labels zodat Google de juiste taal toont.
+- **Aparte pagina's per taal:** Nederlands in de hoofdmap, de andere talen in `/en/`, `/tr/` en `/ar/` (elk met dezelfde 6 pagina's). Alle versies krijgen `hreflang`-labels zodat Google de juiste taal toont. De taalkeuze linkt naar dezelfde pagina in de andere taal.
 - **Vertalingen laten nakijken** door iemand die de taal als moedertaal spreekt. Let bij Arabisch op dat veel bewoners Marokkaans-Arabisch (Darija) of Tarifit spreken; de site gebruikt gewoon, eenvoudig Arabisch.
 
 ## 10. Pagina's
 1. **Home** – sterke openingsfoto, korte belofte, afspraakknop, drukte-blok, top 3 diensten, reviews (voorbeeld), Instagram-sfeer
-2. **Diensten en prijzen** – volledige prijslijst met duur, extra aanbod (vader + zoon, cadeaubon) en een **stijlgalerij "Kies je fade"**: low fade, mid fade, high fade, taper en burst fade, elk met een foto (placeholder) en naam. De klant kan gewoon aanwijzen wat hij wil; dat werkt ook als je de taal niet goed spreekt.
+2. **Diensten en prijzen** – volledige prijslijst met duur, extra aanbod (vader + zoon, cadeaubon), producten en een **stijlgalerij "Kies je fade"**: low fade, mid fade, high fade, taper en burst fade, elk met een foto (placeholder) en naam. De klant kan gewoon aanwijzen wat hij wil; dat werkt ook als je de taal niet goed spreekt.
 3. **Afspraak maken** – voorbeeld-boekingsoverzicht + uitleg over binnenlopen, betalen en afzeggen
-4. **Over Karim** – verhaal, foto-plek, waarom Knipkoning (en het team, zie "Nog te beslissen" 1)
+4. **Over Karim** – verhaal, foto-plek, waarom Knipkoning, en het team van 3 kappers
 5. **Contact** – adres (placeholder), kaart, openingstijden, bereikbaarheid, bellen/WhatsApp, Instagram en TikTok
 6. **Privacyverklaring** – korte pagina, alleen gelinkt vanuit de footer
 

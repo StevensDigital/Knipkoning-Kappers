@@ -4,29 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Afspraken met de gebruiker
 
-### Over mij
-- Ik ben beginner. Leg in gewone taal uit wat je doet en waarom.
-- Antwoord in het Nederlands.
-
-### Werkwijze
-- Maak eerst een plan bij opdrachten met meer dan één bestand en wacht op mijn akkoord.
-- Werk in kleine stappen. Maak na elke afgeronde stap een Git-opslagpunt.
-- Vraag het als iets onduidelijk is, in plaats van te gokken.
-
-### Techniek
-- Gewone HTML, CSS en een beetje JavaScript. Geen frameworks tenzij ik erom vraag.
-- Mappen: index.html in de hoofdmap, css/, js/ en images/.
-- Bestandsnamen in kleine letters, met koppeltekens, zonder spaties.
-
-### Een pagina is pas af als
-- hij goed werkt op een telefoon (vanaf 375 px breed) en op een laptop;
-- hij een eigen `<title>`, een meta description en precies één `<h1>` heeft;
-- alle afbeeldingen een alt-tekst hebben en kleiner zijn dan 300 KB;
-- de tekst minimaal 16px is, met goed contrast;
-- er één duidelijke knop is voor de belangrijkste actie.
-
-### Controle
-- Controleer na elke wijziging zelf de punten hierboven en meld wat je niet kon controleren.
+Mijn algemene afspraken (beginner, Nederlands, eerst een plan, werkwijze, techniek en "Een pagina is pas af als") staan in mijn persoonlijke CLAUDE.md (`C:\Users\svn\.claude\CLAUDE.md`) en gelden ook hier.
 
 ## Project
 

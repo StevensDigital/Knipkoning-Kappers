@@ -12,7 +12,7 @@ Website voor **Knipkoning Kappers**, een verzonnen herenkapper/barbershop in de 
 
 **Stand van zaken (10-12-2026):** er is nog geen code. Alleen `briefing.md`, `CLAUDE.md` en `.gitignore`. Werk deze sectie bij zodra er pagina's en conventies bijkomen.
 
-- **Git:** de map is een Git-project (branch `main`). Nog **niet** gekoppeld aan GitHub; er komt een eigen, aparte opslagplaats (dus niet de receptensite `Recepten-site`). Maak na elke afgeronde stap een opslagpunt (commit) met een korte Nederlandse beschrijving. Push alleen naar GitHub als de gebruiker erom vraagt. Inloggen gaat via Git Credential Manager in de browser; `gh` is niet geïnstalleerd.
+- **Git:** de map is een Git-project (branch `main`), gekoppeld aan een eigen GitHub-opslagplaats: `origin` = https://github.com/StevensDigital/Knipkoning-Kappers (sinds 10-12-2026). Dit is een andere opslagplaats dan de receptensite. Maak na elke afgeronde stap een opslagpunt (commit) met een korte Nederlandse beschrijving. Push alleen naar GitHub als de gebruiker erom vraagt. Inloggen gaat via Git Credential Manager in de browser; `gh` is niet geïnstalleerd.
 - **Online zetten:** later via Netlify (geen eigen domeinnaam in deze versie).
 - De map staat in OneDrive. Geeft Git vreemde fouten over vergrendelde bestanden, laat de gebruiker dan de OneDrive-synchronisatie pauzeren.
 

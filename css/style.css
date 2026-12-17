@@ -70,6 +70,9 @@ h3 { font-size: 1.4rem; }
 
 p { margin: 0 0 var(--ruimte-m); }
 
+/* Lopende tekst (zoals de privacyverklaring): ruimte boven tussenkoppen */
+.tekst h2 { font-size: 1.8rem; margin-block-start: var(--ruimte-l); }
+
 .container {
   width: 100%;
   max-width: var(--breedte);

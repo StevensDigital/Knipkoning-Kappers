@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Jongenscoupe">
+<rect width="400" height="400" fill="#201c1c"/>
+<ellipse cx="200" cy="180" rx="85" ry="105" fill="#3a3a3e"/>
+<clipPath id="c"><ellipse cx="200" cy="180" rx="85" ry="105"/></clipPath>
+<rect x="100" y="70" width="200" height="100" fill="#0b0b0b" clip-path="url(#c)"/>
+<path d="M80 400 C90 320 140 300 200 300 C260 300 310 320 320 400 Z" fill="#2a2a2d"/>
+<text x="200" y="380" text-anchor="middle" font-family="Impact, Arial Narrow, sans-serif" font-size="30" fill="#d4a937">JONGENSCOUPE</text>
+</svg>

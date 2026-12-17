@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Donkere barbershop met kappersstoel">
+<defs>
+<radialGradient id="g" cx="70%" cy="40%" r="75%"><stop offset="0" stop-color="#2d2a22"/><stop offset="0.5" stop-color="#161616"/><stop offset="1" stop-color="#0b0b0b"/></radialGradient>
+<pattern id="s" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="40" height="40" fill="#0d0d0d"/><rect width="14" height="40" fill="#d4a937" opacity="0.18"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="url(#g)"/>
+<rect x="1380" y="120" width="70" height="560" rx="35" fill="url(#s)" stroke="#3a3a3e" stroke-width="4"/>
+<g fill="#26262a">
+<rect x="980" y="520" width="300" height="40" rx="10"/>
+<rect x="1000" y="360" width="260" height="170" rx="30"/>
+<rect x="1110" y="560" width="40" height="200"/>
+<rect x="1030" y="750" width="200" height="24" rx="12"/>
+</g>
+<g transform="translate(1040 140) scale(3)" opacity="0.25"><path d="M0 30 L6 6 L18 20 L30 0 L42 20 L54 6 L60 30 Z" fill="#d4a937"/></g>
+</svg>

@@ -336,6 +336,7 @@ a.visueel-verborgen:focus {   /* "Direct naar de inhoud" wordt zichtbaar met Tab
   gap: var(--ruimte-m);
   grid-template-columns: 1fr;
 }
+.raster--5 { grid-template-columns: repeat(2, 1fr); } /* fades: 2 naast elkaar op de telefoon */
 
 .kaart {
   background: var(--antraciet);
@@ -380,6 +381,7 @@ a.visueel-verborgen:focus {   /* "Direct naar de inhoud" wordt zichtbaar met Tab
   display: block;
   font-family: var(--font-kop);
   font-size: 1.5rem;
+  font-weight: 400;            /* Impact is al zwaar; anders wordt hij nep-vet */
   text-transform: uppercase;
 }
 

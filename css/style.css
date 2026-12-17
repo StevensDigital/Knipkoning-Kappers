@@ -130,6 +130,7 @@ a.visueel-verborgen:focus {   /* "Direct naar de inhoud" wordt zichtbaar met Tab
   letter-spacing: 0.03em;
 }
 .knop--hoofd:hover { background: var(--goud-licht); color: var(--zwart); }
+.knop:disabled { opacity: 0.5; cursor: not-allowed; }
 
 /* Rustige knoppen: bellen, WhatsApp, binnenlopen, social */
 .knop--rustig {
@@ -598,7 +599,7 @@ a.visueel-verborgen:focus {   /* "Direct naar de inhoud" wordt zichtbaar met Tab
 @media (min-width: 40rem) {
   .raster--2 { grid-template-columns: repeat(2, 1fr); }
   .raster--3 { grid-template-columns: repeat(2, 1fr); }
-  .keuzes { grid-template-columns: repeat(2, 1fr); }
+  .keuzes:not(.keuzes--klein) { grid-template-columns: repeat(2, 1fr); }
   .insta-raster { grid-template-columns: repeat(6, 1fr); }
   .container { padding-inline: var(--ruimte-l); }
 }

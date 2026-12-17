@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Afspraak maken | Knipkoning Kappers, kapper Schilderswijk Den Haag</title>
+  <meta name="description" content="Maak online een afspraak bij Knipkoning Kappers in de Schilderswijk, Den Haag. Kies je dienst, je kapper en een vrije tijd, of loop gewoon binnen.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="visueel-verborgen" href="#inhoud">Direct naar de inhoud</a>
+  <p class="demo-label">Demo-website · Knipkoning Kappers is een verzonnen zaak</p>
+
+  <header class="header">
+    <div class="container header__binnen">
+      <a class="logo" href="index.html" aria-label="Knipkoning Kappers, naar de homepagina">
+        <svg viewBox="0 0 60 30" aria-hidden="true"><path d="M0 30 L6 6 L18 20 L30 0 L42 20 L54 6 L60 30 Z" fill="currentColor"/></svg>
+        <span>Knip<em>koning</em></span>
+      </a>
+      <button class="menu-knop" type="button" aria-expanded="false" aria-controls="hoofdmenu">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg>
+        Menu
+      </button>
+      <nav class="nav" id="hoofdmenu" aria-label="Hoofdmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="diensten.html">Diensten &amp; prijzen</a></li>
+          <li><a href="afspraak.html" aria-current="page">Afspraak</a></li>
+          <li><a href="over-karim.html">Over Karim</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="taal" aria-label="Taal kiezen">
+          <a href="afspraak.html" lang="nl" aria-current="true">NL</a>
+          <span lang="en" title="Binnenkort">EN</span>
+          <span lang="tr" title="Yakında">TR</span>
+          <span lang="ar" title="قريباً">AR</span>
+          <small>EN · TR · AR binnenkort</small>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="drukte-regel">
+    <div class="container">
+      <a href="index.html#nu" data-drukte-regel><span class="stip"></span> Drukte in de zaak bekijken</a>
+    </div>
+  </div>
+  <p class="melding" data-melding hidden></p>
+
+  <main id="inhoud">
+    <section class="pagina-kop">
+      <div class="container">
+        <h1>Maak een afspraak</h1>
+        <p>Kies je dienst, je kapper, een dag en een tijd. Klaar in een minuut. Liever zonder afspraak? <a href="#binnenlopen">Loop gewoon binnen.</a></p>
+      </div>
+    </section>
+
+    <section class="sectie" aria-labelledby="boeken-kop">
+      <div class="container" style="max-width: 52rem;">
+        <h2 id="boeken-kop" class="visueel-verborgen">Online boeken</h2>
+        <p class="klein"><span class="voorbeeld-label">Demo</span> Dit is een voorbeeld van online boeken. Er wordt niets verstuurd en je hoeft geen gegevens in te vullen. Later komt hier een echt boekingssysteem.</p>
+
+        <form class="boeking" id="boeking" novalidate>
+          <fieldset>
+            <legend><span>1.</span> Wat wil je laten doen?</legend>
+            <div class="keuzes" id="keuze-dienst"></div>
+            <div class="upsell" id="upsell" hidden>
+              <p id="upsell-tekst"></p>
+              <button type="button">Ja, baard erbij</button>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend><span>2.</span> Bij wie?</legend>
+            <div class="keuzes" id="keuze-kapper"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend><span>3.</span> Welke dag?</legend>
+            <div class="keuzes keuzes--klein" id="keuze-dag"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend><span>4.</span> Hoe laat?</legend>
+            <p class="klein">Doorgestreepte tijden zijn al bezet.</p>
+            <div class="keuzes keuzes--klein" id="keuze-tijd" aria-live="polite"></div>
+          </fieldset>
+
+          <div class="samenvatting">
+            <h3>Jouw afspraak</h3>
+            <div id="samenvatting" aria-live="polite"></div>
+            <button class="knop knop--hoofd" type="submit" id="bevestig" disabled>Maak een afspraak</button>
+          </div>
+
+          <div class="boeking-bevestiging" id="bevestiging" tabindex="-1" hidden>
+            <p><strong>Dit was een demo.</strong> In de echte versie krijg je nu een bevestiging via sms of WhatsApp. Er is niets geboekt en er zijn geen gegevens opgeslagen.</p>
+            <p>Echt langskomen? <a href="tel:+31701234567">Bel 070 123 45 67</a> of loop binnen.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="sectie sectie--donker" id="binnenlopen" aria-labelledby="goed-kop">
+      <div class="container">
+        <div class="sectie-kop">
+          <svg class="kroon-deco" viewBox="0 0 60 30" aria-hidden="true"><path d="M0 30 L6 6 L18 20 L30 0 L42 20 L54 6 L60 30 Z" fill="currentColor"/></svg>
+          <h2 id="goed-kop">Goed om te weten</h2>
+        </div>
+        <div class="raster raster--3">
+          <article class="kaart">
+            <h3>Binnenlopen</h3>
+            <p>Geen zin om te plannen? Loop gewoon binnen. Bovenaan de site zie je hoe druk het nu is en hoe lang je ongeveer wacht.</p>
+            <p><a href="index.html#nu">Bekijk de drukte nu</a></p>
+          </article>
+          <article class="kaart">
+            <h3>Betalen</h3>
+            <p>Je betaalt na afloop in de zaak, met pin of contant. Online vooruitbetalen is niet nodig.</p>
+          </article>
+          <article class="kaart">
+            <h3>Afzeggen</h3>
+            <p>Kan je toch niet? Zeg kosteloos af tot 2 uur van tevoren. Kom je niet opdagen zonder af te zeggen, dan vragen we je de volgende keer om vooraf te betalen.</p>
+          </article>
+        </div>
+        <div class="knoppen" style="justify-content:center; margin-block-start: var(--ruimte-l);">
+          <a class="knop knop--rustig" href="tel:+31701234567">Bel 070 123 45 67</a>
+          <a class="knop knop--rustig" href="https://wa.me/31612345678" rel="noopener">WhatsApp ons</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="raster raster--3">
+        <div>
+          <h2>Knipkoning Kappers</h2>
+          <p>Voorbeeldstraat 1<br>2525 XX Den Haag (Schilderswijk)</p>
+          <p><a href="tel:+31701234567">070 123 45 67</a><br><a href="https://wa.me/31612345678" rel="noopener">WhatsApp 06 12 34 56 78</a></p>
+        </div>
+        <div>
+          <h2>Openingstijden</h2>
+          <ul>
+            <li>Maandag t/m zaterdag: 9:00 – 20:00</li>
+            <li>Zondag: gesloten</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Volg ons</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/knipkoning.denhaag/" rel="noopener">Instagram @knipkoning.denhaag</a></li>
+            <li><a href="https://www.tiktok.com/@knipkoning.denhaag" rel="noopener">TikTok @knipkoning.denhaag</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__onder">
+        <p>© <span data-jaar>2026</span> Knipkoning Kappers · KvK 00000000 (voorbeeld)</p>
+        <p><a href="privacyverklaring.html">Privacyverklaring</a> · Demo-website: adres, telefoon en foto's zijn voorbeelden</p>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobiele-balk" aria-label="Snel contact">
+    <a class="balk-hoofd" href="afspraak.html">Afspraak</a>
+    <a href="tel:+31701234567">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+      Bellen
+    </a>
+    <a href="https://wa.me/31612345678" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20z"/></svg>
+      WhatsApp
+    </a>
+  </nav>
+
+  <script src="js/demo-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

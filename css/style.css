@@ -98,6 +98,11 @@ p { margin: 0 0 var(--ruimte-m); }
   position: absolute; width: 1px; height: 1px; overflow: hidden;
   clip: rect(0 0 0 0); white-space: nowrap;
 }
+a.visueel-verborgen:focus {   /* "Direct naar de inhoud" wordt zichtbaar met Tab */
+  position: static; width: auto; height: auto; clip: auto;
+  display: block; padding: var(--ruimte-s) var(--ruimte-m);
+  background: var(--goud); color: var(--zwart);
+}
 
 /* ---------- Knoppen ---------- */
 .knop {
@@ -173,7 +178,7 @@ p { margin: 0 0 var(--ruimte-m); }
   text-transform: uppercase;
 }
 .logo svg { width: 2rem; height: 1.3rem; color: var(--goud); }
-.logo span { color: var(--goud); }
+.logo em { color: var(--goud); font-style: normal; }
 
 .menu-knop {
   display: inline-flex;
